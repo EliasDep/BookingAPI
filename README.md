@@ -37,7 +37,6 @@ Esto evita inconsistencias y permite mayor flexibilidad y escalabilidad.
 
 La lógica de reservas implementa validaciones de solapamiento utilizando rangos de tiempo:
 
-```txt
 A.start < B.end && A.end > B.start
 Además, las operaciones críticas utilizan MongoDB Transactions para evitar race conditions y reservas duplicadas en escenarios concurrentes.
 
